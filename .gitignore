@@ -1,0 +1,47 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment
+.env
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+*.xml
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+
+# Logs
+*.log
+logs/
+
+# Data / models (keep sample only)
+data/telemetry/
+data/cache/
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db

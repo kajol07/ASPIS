@@ -1,0 +1,60 @@
+{
+  "job_name": "AdSelectionPipeline",
+  "date": "2026-02-25",
+  "metrics": [
+    {"date": "2026-01-27", "impression_count": 47823412, "click_count": 1451823, "revenue_usd": 118432.5, "quick_back_rate": 0.4312, "fill_rate": 0.8821, "null_rate": 0.0021, "row_count": 47823412, "shuffle_bytes": 78234567890, "vertex_duration_secs": 598.2, "distinct_count": 8123456, "au_consumed": 812},
+    {"date": "2026-01-28", "impression_count": 35210932, "click_count": 1031823, "revenue_usd": 89210.0, "quick_back_rate": 0.4100, "fill_rate": 0.8652, "null_rate": 0.0019, "row_count": 35210932, "shuffle_bytes": 61234567890, "vertex_duration_secs": 421.5, "distinct_count": 7823456, "au_consumed": 701},
+    {"date": "2026-01-29", "impression_count": 36123456, "click_count": 1089234, "revenue_usd": 91234.75, "quick_back_rate": 0.4280, "fill_rate": 0.8701, "null_rate": 0.0022, "row_count": 36123456, "shuffle_bytes": 63456789012, "vertex_duration_secs": 445.8, "distinct_count": 7956789, "au_consumed": 723},
+    {"date": "2026-01-30", "impression_count": 48912345, "click_count": 1523456, "revenue_usd": 122345.5, "quick_back_rate": 0.4390, "fill_rate": 0.8891, "null_rate": 0.0018, "row_count": 48912345, "shuffle_bytes": 82345678901, "vertex_duration_secs": 612.3, "distinct_count": 8234567, "au_consumed": 834},
+    {"date": "2026-01-31", "impression_count": 47234567, "click_count": 1456789, "revenue_usd": 118901.25, "quick_back_rate": 0.4220, "fill_rate": 0.8789, "null_rate": 0.0023, "row_count": 47234567, "shuffle_bytes": 79234567890, "vertex_duration_secs": 589.1, "distinct_count": 8012345, "au_consumed": 801},
+    {"date": "2026-02-01", "impression_count": 36789012, "click_count": 1112345, "revenue_usd": 93456.0, "quick_back_rate": 0.4150, "fill_rate": 0.8612, "null_rate": 0.0020, "row_count": 36789012, "shuffle_bytes": 64567890123, "vertex_duration_secs": 459.2, "distinct_count": 7834567, "au_consumed": 712},
+    {"date": "2026-02-02", "impression_count": 35678901, "click_count": 1078234, "revenue_usd": 90123.5, "quick_back_rate": 0.4080, "fill_rate": 0.8634, "null_rate": 0.0021, "row_count": 35678901, "shuffle_bytes": 62345678901, "vertex_duration_secs": 432.1, "distinct_count": 7712345, "au_consumed": 698},
+    {"date": "2026-02-03", "impression_count": 48234567, "click_count": 1498765, "revenue_usd": 120456.75, "quick_back_rate": 0.4350, "fill_rate": 0.8834, "null_rate": 0.0019, "row_count": 48234567, "shuffle_bytes": 81234567890, "vertex_duration_secs": 603.7, "distinct_count": 8123456, "au_consumed": 823},
+    {"date": "2026-02-04", "impression_count": 49123456, "click_count": 1534567, "revenue_usd": 123456.5, "quick_back_rate": 0.4401, "fill_rate": 0.8912, "null_rate": 0.0017, "row_count": 49123456, "shuffle_bytes": 83456789012, "vertex_duration_secs": 621.4, "distinct_count": 8345678, "au_consumed": 845},
+    {"date": "2026-02-05", "impression_count": 47012345, "click_count": 1434567, "revenue_usd": 117890.25, "quick_back_rate": 0.4198, "fill_rate": 0.8756, "null_rate": 0.0022, "row_count": 47012345, "shuffle_bytes": 78901234567, "vertex_duration_secs": 581.9, "distinct_count": 7989012, "au_consumed": 798},
+    {"date": "2026-02-24", "impression_count": 48456789, "click_count": 1512345, "revenue_usd": 121234.0, "quick_back_rate": 0.4312, "fill_rate": 0.8867, "null_rate": 0.0020, "row_count": 48456789, "shuffle_bytes": 80123456789, "vertex_duration_secs": 598.6, "distinct_count": 8156789, "au_consumed": 819},
+    {"date": "2026-02-25", "impression_count": 51234567, "click_count": 1623456, "revenue_usd": 156789.5, "quick_back_rate": 0.2843, "fill_rate": 0.8734, "null_rate": 0.0178, "row_count": 51234567, "shuffle_bytes": 289456789012, "vertex_duration_secs": 2723.4, "distinct_count": 8234567, "au_consumed": 2387}
+  ],
+  "schema": {
+    "auction_id_64": "long",
+    "request_id": "string",
+    "user_id": "long",
+    "slot_position": "int",
+    "campaign_id": "long",
+    "campaign_type": "string",
+    "country_code": "string",
+    "impression_count": "long",
+    "click_count": "long",
+    "revenue_usd": "float",
+    "quick_back_rate": "double",
+    "fill_rate": "double",
+    "null_rate": "double",
+    "device_type": "string",
+    "ad_format": "string",
+    "row_count": "long"
+  },
+  "prev_schema": {
+    "auction_id_64": "long",
+    "request_id": "string",
+    "user_id": "long",
+    "ad_slot_position": "int",
+    "campaign_id": "long",
+    "campaign_type": "string",
+    "country_code": "string",
+    "impression_count": "long",
+    "click_count": "long",
+    "revenue_usd": "double",
+    "quick_back_rate": "double",
+    "fill_rate": "double",
+    "null_rate": "double",
+    "device_type": "string",
+    "ad_format": "string",
+    "row_count": "long"
+  },
+  "logical_plan": "// SCOPE Logical Plan\n@impressions =\n    EXTRACT auction_id_64 : long, revenue_usd : double\n    FROM @input_path\n    USING Extractors.SStream();\n\n@result =\n    SELECT i.*, c.campaign_type\n    FROM @impressions AS i\n    JOIN @campaigns AS c ON i.auction_id_64 == c.campaign_id;",
+  "metadata": {
+    "vc": "cosmos09/cosmosadmin",
+    "priority": 1000,
+    "au_limit": 2400
+  }
+}
