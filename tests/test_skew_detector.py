@@ -57,7 +57,7 @@ class TestSkewPredictor:
         prob = predictor.predict_proba(high_skew_features)
         assert 0.0 <= prob <= 1.0
 
-    def test_training_data_generation():
+    def test_training_data_generation(self):
         X, y = SkewPredictor._generate_training_data(n=100, seed=0)
         assert X.shape == (100, 6)
         assert y.shape == (100,)

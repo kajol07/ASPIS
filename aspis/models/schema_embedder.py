@@ -65,6 +65,10 @@ class SchemaEmbedder:
             return float(np.dot(embs[0], embs[1]))
         return self._char_ngram_similarity(field_a, field_b)
 
+    def similarity_batch(self, field: str, candidates: list[str]) -> list[float]:
+        """Compute similarity between one field and each candidate in a list."""
+        return [self.similarity(field, c) for c in candidates]
+
     def batch_similarity(self, fields_a: list[str], fields_b: list[str]) -> np.ndarray:
         """
         Compute pairwise similarity matrix between two field lists.

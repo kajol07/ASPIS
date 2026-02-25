@@ -179,6 +179,6 @@ class SchemaAgent:
         return (
             f"// ASPIS Auto-Fix: Safe type cast\n"
             f"@fixed = SELECT *,\n"
-            f"    (CAST {field} AS {new_type ?? 'string'}) AS {field}\n"
+            f"    (CAST {field} AS {new_type or 'string'}) AS {field}\n"
             f"    FROM InputTable;"
         )

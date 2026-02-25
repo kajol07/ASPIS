@@ -103,6 +103,10 @@ class DriftDetector:
             logger.warning(f"IsolationForest failed: {e}")
             return []
 
+    def detect_multivariate(self, df: pd.DataFrame) -> list[int]:
+        """Run IsolationForest on a pre-filtered numeric DataFrame. Returns anomaly row indices."""
+        return self._run_isolation_forest(df.fillna(0).astype(float))
+
     def _rolling_zscore(self, df: pd.DataFrame, window: int = 7) -> dict[str, dict]:
         """
         Detect latest-point drift using rolling z-score.
